@@ -711,6 +711,16 @@ h1{font-size:clamp(43px,5vw,70px);line-height:1.09;letter-spacing:-3px;font-weig
   <link rel="icon" href="./image/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="./image/favicon-32.png">
   <link rel="apple-touch-icon" sizes="192x192" href="./image/favicon-192.png">
+<style>
+/* Direction premium validée : bleu nuit et violet, sans modification des parcours. */
+:root{--violet:#7654ed;--violet-dark:#5635cf;--text:#17152e;--muted:#59657a;--border:#e4e3ef}
+.hero{background:radial-gradient(ellipse at 85% 20%,#3b286b 0%,transparent 55%),#17152e;color:#fff;padding:76px 0 72px}.hero-wrap{gap:44px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.hero h1{font-size:clamp(38px,4.2vw,59px);letter-spacing:-2px;line-height:1.13}.hero h1 span{color:#c3b4ff}.hero p{color:#ded9ec}.hero .eyebrow{background:#ffffff12;border-color:#ffffff30;color:#d9ceff}.hero .btn-primary{background:#7654ed}.hero .btn-secondary{background:transparent;color:#fff;border-color:#a29ab8}.hero-reassurance{color:#e0d9f3}.hero-visual{color:#17152e;min-width:0;box-shadow:0 24px 60px #08051c66}.hero-visual img{height:auto}.hero + .section{padding:24px 0 38px}.stats{box-shadow:none}.trust-item strong{color:#5635cf}
+#fonctionnalites{background:#f6f5fb}.feature-grid{gap:16px}.card{padding:24px;min-width:0}.card h3{font-size:17px}.card p,.shot-body p{font-size:14px;line-height:1.65}#fonctionnalites .card{border-top:3px solid #d8ccff}#fonctionnalites .card h3:before{display:block;color:#6545df;font-size:12px;letter-spacing:1.5px;margin-bottom:12px;font-weight:800}#fonctionnalites .card:nth-child(1) h3:before,#fonctionnalites .card:nth-child(2) h3:before{content:'01 / PLANIFIER'}#fonctionnalites .card:nth-child(3) h3:before,#fonctionnalites .card:nth-child(4) h3:before{content:'02 / COORDONNER'}#fonctionnalites .card:nth-child(5) h3:before,#fonctionnalites .card:nth-child(6) h3:before{content:'03 / FACTURER'}#fonctionnalites .card:nth-child(7) h3:before,#fonctionnalites .card:nth-child(8) h3:before{content:'04 / PILOTER'}
+.shot-button img{object-fit:contain;background:#f4f3fa;padding:8px}.shot-body{border-top:1px solid #eceaf4}.shot-button:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #967aff;outline-offset:3px}.demo-full-cta{padding:0 20px}
+#tarifs{background:#f6f5fb}.pricing{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.price-card{padding:19px 16px}.price-card.featured{background:#211b40;color:#fff;border-color:#7654ed}.price-card.featured .price-value{color:#d0c2ff}.price-card.featured .price-range,.price-card.featured .price-list,.price-card.featured .price-value small{color:#e0d9ef}.price-card .btn{padding:0 8px;font-size:13px}.price-card .price-value{font-size:clamp(23px,2.1vw,30px)}.price-list li{font-size:13px}.price-card .tag{font-size:11px}.price-card .price-range{min-height:21px}
+.partner-section{background:#fff}.partner-art{background:linear-gradient(145deg,#17152e,#5034a0)}.seo-section .card{box-shadow:none}.seo-section .card p{font-size:13px}.seo-section .card-link{font-size:13px}.cta-final{background:#17152e}.section[id]{scroll-margin-top:100px}.brand{min-width:0}.brand span:last-child{white-space:nowrap}.nav-cta{white-space:nowrap}
+@media(max-width:1100px){.pricing{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:860px){.hero{padding:48px 0}.hero-wrap{grid-template-columns:1fr;gap:30px}.pricing{grid-template-columns:repeat(2,minmax(0,1fr))}.hero h1{font-size:clamp(36px,7vw,53px)}.section[id]{scroll-margin-top:130px}}@media(max-width:580px){.pricing{grid-template-columns:1fr}.brand{font-size:15px;gap:7px}.brand-badge,.brand-badge img{width:36px;height:36px}.nav-cta{font-size:11px;padding:0 8px;white-space:normal;text-align:center}.topbar-inner{gap:8px}.hero h1{font-size:38px;letter-spacing:-1.5px}.hero-visual{padding:9px}.hero .eyebrow{font-size:11px}.cta-final h2{font-size:29px}.section[id]{scroll-margin-top:80px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -725,7 +735,7 @@ h1{font-size:clamp(43px,5vw,70px);line-height:1.09;letter-spacing:-3px;font-weig
 </div>
 </header>
 <main id="top">
-<section class="hero" id="accueil"><div class="container hero-wrap"><div class="hero-copy"><div class="eyebrow"><span class="dot"></span> Logiciel de gestion pour conciergeries</div><h1>Gérez toute votre conciergerie<br/><span>depuis un seul espace.</span></h1><p>Réservations, plannings, équipes, prestations, facturation et suivi des propriétaires : pilotez votre activité depuis un seul espace, et consacrez plus de temps à vos clients.</p><div class="hero-actions"><a class="btn btn-primary" data-track="signup_click" href="https://cleanup-manager.fr/">Commencer gratuitement <span aria-hidden="true">↗</span></a><a class="btn btn-secondary" data-track="demo_click" href="https://cleanup-manager.fr/demo-metier.html">Découvrir la démonstration <span aria-hidden="true">→</span></a></div><div class="hero-reassurance"><span>✓ Gratuit jusqu'à 2 logements</span><span>✓ Sans commission sur les réservations</span></div></div><div class="hero-visual"><div class="visual-label"><span class="status-dot"></span> Aperçu de votre espace de gestion</div><img alt="Capture réelle du tableau de bord CleanUp Manager" loading="eager" src="./image/tableau-de-bord.png"/><div class="visual-caption"><strong>Une vue claire sur toute votre activité.</strong><span>Du premier logement à une équipe structurée.</span></div></div></div></section>
+<section class="hero" id="accueil"><div class="container hero-wrap"><div class="hero-copy"><div class="eyebrow"><span class="dot"></span> Logiciel de gestion pour conciergeries</div><h1>Développez votre conciergerie.<br/><span>Pas votre charge administrative.</span></h1><p>De la réservation à la facturation, centralisez votre activité, coordonnez vos équipes et gardez la maîtrise de votre gestion.</p><div class="hero-actions"><a class="btn btn-primary" data-track="signup_click" href="https://cleanup-manager.fr/">Commencer gratuitement <span aria-hidden="true">↗</span></a><a class="btn btn-secondary" data-track="demo_click" href="https://cleanup-manager.fr/demo-metier.html">Découvrir la démonstration <span aria-hidden="true">→</span></a></div><div class="hero-reassurance"><span>✓ Gratuit jusqu'à 2 logements</span><span>✓ Sans commission sur les réservations</span></div></div><div class="hero-visual"><div class="visual-label"><span class="status-dot"></span> Aperçu de votre espace de gestion</div><img alt="Capture réelle du tableau de bord CleanUp Manager" loading="eager" src="./image/tableau-de-bord.png"/><div class="visual-caption"><strong>Une vue claire sur toute votre activité.</strong><span>Du premier logement à une équipe structurée.</span></div></div></div></section>
 <section class="section">
 <div class="container">
 <div class="stats"><div class="trust-item"><strong>0 €</strong><span>jusqu'à 2 logements</span></div><div class="trust-item"><strong>0 %</strong><span>de commission sur vos réservations</span></div><div class="trust-item"><strong>1 espace</strong><span>pour centraliser votre gestion</span></div><div class="trust-item"><strong>5 offres</strong><span>qui évoluent avec votre activité</span></div></div>
@@ -735,8 +745,8 @@ h1{font-size:clamp(43px,5vw,70px);line-height:1.09;letter-spacing:-3px;font-weig
 <section class="section" id="fonctionnalites">
 <div class="container">
 <div class="section-head">
-<h2>Tout ce qu’il faut pour piloter votre conciergerie</h2>
-<p>Une organisation fluide, de la réservation au relevé propriétaire. Sans multiplier les outils.</p>
+<h2>Une organisation maîtrisée, de A à Z.</h2>
+<p>Planifiez vos séjours, coordonnez les interventions, facturez vos prestations et suivez vos propriétaires sans multiplier les outils.</p>
 </div>
 <div class="feature-grid">
 <article class="card">
@@ -761,7 +771,7 @@ h1{font-size:clamp(43px,5vw,70px);line-height:1.09;letter-spacing:-3px;font-weig
 </article>
 <article class="card">
 <h3>Relevés propriétaires</h3>
-<p>Une base propre pour suivre ce qui doit être présenté, refacturé ou réglé.</p>
+<p>Suivez les prestations, les montants à refacturer et les règlements propriétaires.</p>
 </article>
 <article class="card">
 <h3>Airbnb, Booking, Abritel</h3>
@@ -815,7 +825,7 @@ h1{font-size:clamp(43px,5vw,70px);line-height:1.09;letter-spacing:-3px;font-weig
 </button>
 <div class="shot-body">
 <h3>Facturation</h3>
-<p>Documents commerciaux et logique de suivi plus propre pour la conciergerie.</p>
+<p>Devis, factures, avoirs et règlements réunis dans votre espace de gestion.</p>
 </div>
 </article>
 <article class="shot-card">
@@ -824,7 +834,7 @@ h1{font-size:clamp(43px,5vw,70px);line-height:1.09;letter-spacing:-3px;font-weig
 </button>
 <div class="shot-body">
 <h3>Espace propriétaire</h3>
-<p>Une relation plus cadrée avec le propriétaire, sans échange dispersé.</p>
+<p>Centralisez les informations et les relevés de vos propriétaires.</p>
 </div>
 </article>
 <article class="shot-card">
@@ -909,6 +919,44 @@ h1{font-size:clamp(43px,5vw,70px);line-height:1.09;letter-spacing:-3px;font-weig
 </section>
 <section class="section partner-section" id="indispensables"><div class="container"><div class="partner-panel"><div><div class="eyebrow">UN SERVICE COMPLÉMENTAIRE</div><h2>Offrez davantage à vos propriétaires.<br/><span>Développez aussi vos revenus.</span></h2><p>Avec <strong>Les Indispensables du propriétaire</strong>, proposez des outils prêts à l'emploi : diagnostic de rentabilité, optimisation d'annonce, guide d'accueil, contrats et documents utiles.</p><div class="partner-benefits"><span>✓ Services supplémentaires</span><span>✓ Partenariat à 20 % de commission sur les ventes attribuées</span><span>✓ Marque blanche sur devis</span></div><a class="btn btn-primary" data-track="indispensables_click" href="https://conciergerie45.cleanup-manager.fr/les-indispensables-du-proprietaire.html">Découvrir Les Indispensables <span aria-hidden="true">↗</span></a></div><div class="partner-art"><div class="partner-art-top">UNE OFFRE COMPLÉMENTAIRE</div><div class="partner-art-title">Les Indispensables<br/>du propriétaire</div><div class="partner-mini">Rentabilité · Annonce · Accueil · Documents</div><div class="partner-art-bottom">Pour enrichir votre offre de conciergerie</div></div></div></div></section>
 
+<section class="section" id="faq">
+<div class="container">
+<div class="section-head">
+<h2>Questions fréquentes</h2>
+</div>
+<div class="faq">
+<article class="faq-card">
+<h3>À qui s’adresse CleanUp Manager ?</h3>
+<p>Aux conciergeries Airbnb, gestionnaires de locations courte durée et structures multi-logements qui veulent organiser leur activité terrain.</p>
+</article>
+<article class="faq-card">
+<h3>Est-ce un site de réservation directe ?</h3>
+<p>Non. CleanUp Manager ne sert pas à remplacer Airbnb ou Booking côté voyageur. Il sert à gérer l’organisation interne d’une conciergerie.</p>
+</article>
+<article class="faq-card">
+<h3>Y a-t-il une commission sur les réservations ?</h3>
+<p>Non. Le modèle repose sur l’abonnement mensuel, pas sur un pourcentage prélevé sur vos revenus.</p>
+</article>
+<article class="faq-card">
+<h3>Puis-je commencer gratuitement ?</h3>
+<p>Oui. Le plan gratuit permet de démarrer jusqu’à 2 logements.</p>
+</article>
+<article class="faq-card">
+<h3>Comment créer mon compte ?</h3>
+<p>Directement sur <strong>cleanup-manager.fr</strong>. La vitrine présente le logiciel, le compte se crée sur la plateforme.</p>
+</article>
+<article class="faq-card">
+<h3>Pourquoi utiliser un logiciel dédié à la conciergerie ?</h3>
+<p>Parce qu’une conciergerie ne gère pas seulement des réservations : elle coordonne logements, propriétaires, agents, ménages, photos, factures et suivi terrain.</p>
+</article>
+</div>
+<div class="cta-final">
+<h2>Votre prochaine étape : une conciergerie mieux organisée.</h2>
+<p>Découvrez un logiciel pensé pour les besoins concrets des conciergeries, gratuit jusqu’à deux logements.</p>
+<a class="btn btn-primary" data-track="signup_click" href="https://cleanup-manager.fr/">Créer mon compte gratuit</a>
+</div>
+</div>
+</section>
 <section class="section seo-section" id="pages-seo">
 <div class="container">
 <div class="section-head">
@@ -965,44 +1013,6 @@ h1{font-size:clamp(43px,5vw,70px);line-height:1.09;letter-spacing:-3px;font-weig
 <article class="card"><h3>Quel est le tarif moyen d'une conciergerie ?</h3><p>Commission, abonnement ou prestations à la carte : comparer les principaux modèles.</p><a class="card-link" href="/tarif-moyen-conciergerie.html">Comparer les tarifs</a></article>
 <article class="card"><h3>Une conciergerie est-elle rentable ?</h3><p>Simulations et facteurs qui déterminent réellement la marge d'une conciergerie.</p><a class="card-link" href="/conciergerie-est-elle-rentable.html">Calculer la rentabilité</a></article>
 <article class="card"><h3>Combien de logements pour vivre d'une conciergerie ?</h3><p>Simulations à 5, 10, 15 et 20 logements selon le modèle de rémunération.</p><a class="card-link" href="/combien-de-logements-pour-vivre-conciergerie.html">Voir les simulations</a></article>
-</div>
-</div>
-</section>
-<section class="section" id="faq">
-<div class="container">
-<div class="section-head">
-<h2>Questions fréquentes</h2>
-</div>
-<div class="faq">
-<article class="faq-card">
-<h3>À qui s’adresse CleanUp Manager ?</h3>
-<p>Aux conciergeries Airbnb, gestionnaires de locations courte durée et structures multi-logements qui veulent organiser leur activité terrain.</p>
-</article>
-<article class="faq-card">
-<h3>Est-ce un site de réservation directe ?</h3>
-<p>Non. CleanUp Manager ne sert pas à remplacer Airbnb ou Booking côté voyageur. Il sert à gérer l’organisation interne d’une conciergerie.</p>
-</article>
-<article class="faq-card">
-<h3>Y a-t-il une commission sur les réservations ?</h3>
-<p>Non. Le modèle repose sur l’abonnement mensuel, pas sur un pourcentage prélevé sur vos revenus.</p>
-</article>
-<article class="faq-card">
-<h3>Puis-je commencer gratuitement ?</h3>
-<p>Oui. Le plan gratuit permet de démarrer jusqu’à 2 logements.</p>
-</article>
-<article class="faq-card">
-<h3>Comment créer mon compte ?</h3>
-<p>Directement sur <strong>cleanup-manager.fr</strong>. La vitrine présente le logiciel, le compte se crée sur la plateforme.</p>
-</article>
-<article class="faq-card">
-<h3>Pourquoi utiliser un logiciel dédié à la conciergerie ?</h3>
-<p>Parce qu’une conciergerie ne gère pas seulement des réservations : elle coordonne logements, propriétaires, agents, ménages, photos, factures et suivi terrain.</p>
-</article>
-</div>
-<div class="cta-final">
-<h2>Prêt à simplifier votre quotidien ?</h2>
-<p>Découvrez un logiciel pensé pour les besoins concrets des conciergeries, gratuit jusqu’à deux logements.</p>
-<a class="btn btn-primary" data-track="signup_click" href="https://cleanup-manager.fr/">Créer mon compte gratuit</a>
 </div>
 </div>
 </section>
